@@ -1,0 +1,32 @@
+Service,Component,Unit,Unit Price (USD),Low Usage,Medium Usage,High Usage,Low Cost,Medium Cost,High Cost
+AWS Lambda,Requests,per request,$0.0000002,5000,50000,500000,$0.00,$0.00,$0.10
+AWS Lambda,Compute (GB-seconds),per GB-second,$0.0000166667,15000,150000,1500000,$0.00,$0.00,$18.33
+API Gateway HTTP,Requests,per million,$1.00,0.005,0.05,0.5,$0.01,$0.05,$0.50
+DynamoDB,Read Request Units,per million,$0.125,0.1,2,20,$0.01,$0.25,$2.50
+DynamoDB,Write Request Units,per million,$0.625,0.05,0.5,5,$0.03,$0.31,$3.13
+DynamoDB,Storage,per GB-month,$0.25,1,5,25,$0.00,$1.25,$6.25
+,,,,,,Total:,$0.05,$1.86,$30.81
+
+Usage Scenarios,,,,,,,,,
+Low Usage,Development/Testing,10-20 products,1-2 users,Weekly forecasting,,,,$5.50,$8.00,
+Medium Usage,Small Business,100-500 products,5-10 users,Daily forecasting,,,,$25.00,$40.00,
+High Usage,Enterprise,1000+ products,20+ users,Hourly forecasting,,,,$150.00,$250.00,
+
+Free Tier Benefits (First 12 Months),,,,,,,,,
+AWS Lambda,Requests,per month,1000000,Free,Free,Free,$0.00,$0.00,$0.00
+AWS Lambda,Compute,GB-seconds per month,400000,Free,Free,Partial,$0.00,$0.00,$15.00
+API Gateway,HTTP Requests,per month,1000000,Free,Free,Free,$0.00,$0.00,$0.00
+DynamoDB,Storage,GB per month,25,Free,Free,Free,$0.00,$0.00,$0.00
+
+Cost Optimization Opportunities,,,,,,,,,
+Response Caching,DynamoDB Read Reduction,%,30-50,Potential Savings,,,,$0.00,$0.08,$0.75
+Lambda Memory Optimization,Compute Cost Reduction,%,10-20,Potential Savings,,,,$0.00,$0.00,$3.67
+Request Batching,API Gateway Reduction,%,20-30,Potential Savings,,,,$0.00,$0.01,$0.15
+
+Monthly Cost Breakdown by Service,,,,,,,,,
+Service,Low Usage,Medium Usage,High Usage,Percentage (Low),Percentage (Med),Percentage (High),,,
+Lambda,$0.00,$0.00,$18.33,0%,0%,59%,,,
+API Gateway,$0.01,$0.05,$0.50,20%,3%,2%,,,
+DynamoDB,$0.04,$0.56,$5.63,80%,30%,18%,,,
+Buffer/Misc,$5.45,$24.39,$125.54,N/A,67%,21%,,,
+Total,$5.50,$25.00,$150.00,100%,100%,100%,,,
